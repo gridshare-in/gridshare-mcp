@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gridshare": {
+      "type": "http",
+      "url": "https://gridshare.in/mcp"
+    }
+  }
+}

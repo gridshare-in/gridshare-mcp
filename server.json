@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "in.gridshare/gridshare",
+  "title": "GridShare",
+  "description": "GridShare GPU cloud: prices, which GPUs are free now, ready apps and a link to rent. No sign-in.",
+  "version": "1.1.0",
+  "websiteUrl": "https://gridshare.in/use-cases/ai-assistants",
+  "icons": [
+    {
+      "src": "https://gridshare.in/assets/brand/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gridshare.in/mcp"
+    }
+  ]
+}
